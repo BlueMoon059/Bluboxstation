@@ -557,7 +557,7 @@
       - Belt
   - type: BatteryAmmoProvider
     proto: BulletDisabler
-    fireCost: 80  #Dusk Change - buffs disablers to be 12 shot
+    fireCost: 80  #Dusk Change - buffs disablers to be 12 shot (62.5 --> 80)
   - type: GuideHelp
     guides:
     - Security

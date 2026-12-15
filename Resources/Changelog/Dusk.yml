@@ -2905,4 +2905,17 @@
   id: 307
   time: '2026-12-12T04:49:40.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/473
+- author: BlueMoon059
+  changes:
+  - message: Stun Batons no longer do stamina damage on throwing.
+    type: Remove
+  - message: Disablers now have 12 shots in their magazine (up from 10).
+    type: Tweak
+  - message: Disablers now stun in 4 shots, up from 3.
+    type: Tweak
+  - message: Stun Batons now stun in 4 hits, up from 3.
+    type: Tweak
+  id: 308
+  time: '2026-12-15T17:19:15.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/476
 Order: -1

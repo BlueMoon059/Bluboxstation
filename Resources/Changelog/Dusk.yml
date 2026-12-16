@@ -2918,4 +2918,14 @@
   id: 308
   time: '2026-12-15T17:19:15.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/476
+- author: Dizzy-Eevee
+  changes:
+  - message: The iron rock asteroid that spawns at the start of each round will now
+      include the phrase "Abandoned Research Complex" in its name.
+    type: Tweak
+  - message: Added AAC tablet phrases to refer to the ARC.
+    type: Add
+  id: 309
+  time: '2026-12-16T00:46:35.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/481
 Order: -1

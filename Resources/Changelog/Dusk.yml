@@ -2928,4 +2928,27 @@
   id: 309
   time: '2026-12-16T00:46:35.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/481
+- author: Dizzy-Eevee
+  changes:
+  - message: Most nonhumanoid mobs will now face towards the item they're dragging,
+      rather than away from it. Kobolds, monkeys, and scurrets still utilize their
+      tails and thus face away.
+    type: Tweak
+  id: 310
+  time: '2026-12-17T21:29:52.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/483
+- author: Dizzy-Eevee
+  changes:
+  - message: Removed the Weh-pet and Lyrebird implanters.
+    type: Remove
+  - message: Harpies can now learn to mimic the sounds of any instrument in the game
+      by right-clicking them and selecting "Memorize Sound". Memorizing the sound
+      of a DAW allows toggling of DAW mode at will.
+    type: Add
+  - message: Adjusted the names of Harpies' starting instruments to match the format
+      of instruments learned through the new mimicry system.
+    type: Tweak
+  id: 311
+  time: '2026-12-17T21:29:18.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/484
 Order: -1

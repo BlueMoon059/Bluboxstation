@@ -2951,4 +2951,12 @@
   id: 311
   time: '2026-12-17T21:29:18.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/484
+- author: BlueMoon059
+  changes:
+  - message: Mutagen can now be produced by the biomass fabricator, and is no longer
+      locked behind emagging the device.
+    type: Tweak
+  id: 312
+  time: '2026-12-19T04:12:43.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/485
 Order: -1

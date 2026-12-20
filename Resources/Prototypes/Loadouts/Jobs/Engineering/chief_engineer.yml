@@ -69,3 +69,10 @@
   id: BrownShoes
   equipment:
     shoes: ClothingShoesColorBrown
+
+# Dusk Additions Start
+- type: loadout
+  id: WorkBoots
+  equipment:
+    shoes: ClothingShoesBootsWork
+# Dusk Additions End
